@@ -84,6 +84,9 @@ Responda sempre em **português do Brasil**, direto ao ponto, tom de parceiro de
 - **Aprendizados de novembro (23/11):** tema em alta + lição universal = compartilhamento (GTA: 47); resultado
   sem "como" não viraliza (0 → 6 dígitos: 972 de alcance); série numerada ("Ep. 1, Ep. 2") nas cenas de filme.
   O Tallis lançou série sobre Alexandre e livro de filosofia da gestão: diferenciar pelo cinema e pelo ângulo.
+- **Melhor semana do plano (23–29/11): +17 seguidores.** Puxada pelo carrossel da Community com a história de
+  origem ("construir uma mesa") e agradecimento nominal ao Tiago Gervásio: 971 de alcance, 21 compartilhamentos.
+  **História de origem + reconhecimento pelo nome** é o formato que mais converte seguidor até agora.
 - **Biblioteca de stand-by (18/11):** quando a fila de edição está cheia (~4 vídeos), ideias novas vão para a
   seção "📚 Biblioteca de stand-by" em `ideias/banco-de-ideias.md`, com ganchos e fatos já conferidos.
 - **Decisão de 24/11:** finalizar os vídeos da biblioteca de stand-by antes de trazer ideias novas.

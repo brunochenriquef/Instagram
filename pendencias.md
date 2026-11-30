@@ -23,7 +23,8 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 | ✅ 10 VCs publicado (23/11) e dump de SP (24/11) | — | — |
 | ⬜ Matarazzo: gravar no celular (em São Luís) + separar fotos/vídeos seus da Matarazzo feitos em SP | Sáb 28 | sex 27 |
 | ⬜ João Gabriel / Mateus Couto: gravaram algo? | Fazedores Ep. 1 e 2 | quando puder |
-| ⬜ **Gravar O Poderoso Chefão no celular** (pendente desde 17/11) | Reel de seg 30/11 | **fim de semana** |
+| ⬜ **Gravar O Poderoso Chefão no celular** (pendente desde 17/11) | Reel de seg 30/11 | **hoje** |
+| ⬜ Escolher quem homenagear no carrossel de qui 03/12 | Reconhecimento pelo nome | qua 02 |
 | ✅ Quem encontrar em SP: João Gabriel | Collab de qui 19 | 16/11 |
 | ⬜ @ do João + ok dele para citar o Theo e a PIB | Collab de qui 19 | antes de gravar |
 | ⬜ Agendar o carrossel de São Luís antes de viajar | Sex 20 | antes da viagem |
