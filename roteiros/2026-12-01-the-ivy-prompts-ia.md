@@ -12,6 +12,28 @@ Formato de todas as cenas: **vertical 9:16, 4–5 segundos, estilo cinematográf
   ou do kit de imprensa do restaurante. Evitar print do Instagram/site deles.
 - **Marcar "Feito com IA"** ao postar (exigência do Instagram para conteúdo realista gerado por IA).
 
+## Primeira vez com IA: o caminho mais simples (01/12)
+
+Não precisa conectar nada nem ligar skill. A IA que gera imagem fica fora daqui; o Claude monta o vídeo.
+
+1. **Gerar as imagens no ChatGPT** (o Bruno já usa). Abrir uma conversa nova, colar a mensagem-mestre
+   abaixo e depois mandar os prompts das cenas 1 a 8, um por vez. Imagem parada é melhor que vídeo de IA
+   para começar: sai mais bonita, mais coerente entre as cenas, e o movimento (zoom lento) entra na montagem.
+2. **Salvar as 8 imagens** e subir numa pasta do Google Drive chamada **"Reel The Ivy"**.
+3. **Gravar a narração** no gravador do celular (lugar silencioso, celular a um palmo da boca, ler devagar).
+   Mandar o áudio na mesma pasta. Se travar numa frase, repete só ela: o Claude corta.
+4. **Fotos reais do The Ivy:** responder aqui "autorizo baixar as fotos do Wikimedia Commons" e o Claude
+   busca as de licença livre, com crédito. Ou o Bruno escolhe e põe na pasta.
+5. **Cenas 9 e 10:** um vídeo dele na marina/Community (já tem) e 3s falando "Segue pra mais histórias assim".
+6. Avisar o Claude: ele monta (imagens com movimento + fotos reais + voz + texto na tela) e devolve o .mp4.
+
+**Mensagem-mestre para colar no ChatGPT:**
+
+> Vou te pedir 8 imagens para um Reel. Todas no formato vertical 9:16, estilo cinematográfico, luz quente,
+> paleta sóbria (madeira escura, dourado, verde-escuro), sem texto, sem logos e sem placas na imagem.
+> Mantenha o mesmo estilo em todas. Não recrie nenhum restaurante real: são cenas de atmosfera.
+> Me responda só com a imagem. Primeira cena:
+
 ## Cenas (prompts em inglês funcionam melhor na maioria das ferramentas)
 
 | # | Narração | Prompt da cena |
