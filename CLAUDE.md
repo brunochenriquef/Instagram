@@ -33,7 +33,9 @@ Responda sempre em **português do Brasil**, direto ao ponto, tom de parceiro de
   só como bônus, quando acontecer algo realmente aspiracional (São Luís ≠ Europa: não forçar).
 - **Collab é o formato que mais funciona.** Série fixa "Fazedores": 1 membro da Community por semana
   (3 perguntas, post em collab). Cortes de encontros em collab com @communityne.
-- **Sem impulsionamento pago no perfil pessoal.** Tráfego pago só na Move.
+- **Impulsionamento (atualizado em 01/12):** o Bruno impulsionou de leve o Reel dos 10 VCs e trouxe seguidores
+  (1.715 em 01/12). Liberado **impulsionamento leve em Reels que já performaram organicamente**. Medir sempre
+  orgânico × pago separadamente. Tráfego pago da Move continua separado.
 - **Ritmo (04/11):** começar leve. Reels por semana: 1 → 3 → 4 → 5. Formatos de entrada:
   estático com frase, Reel de fala (case, ponto de vista, **filosofia**: o Bruno gosta).
 - **Estáticos: tom sério, reflexivo e profundo** (decisão de 04/11). Frase de abertura forte + legenda
@@ -62,7 +64,9 @@ Responda sempre em **português do Brasil**, direto ao ponto, tom de parceiro de
   1 a cada 2 semanas (na prática, o Bruno está fazendo semanal). Identidade visual nova a partir de 13/11: mais clean. Medir com cupom ou código próprio (ex.: FAZEDORES) para saber quantas reservas vieram.
 - **LinkedIn:** o Bruno também posta lá. Versões longas e mais profundas (ex.: Alexandre, o Grande, 06/11).
   Fluxo bom: tese longa no Threads/LinkedIn → ver o que performa → versão em Reel no Instagram.
-- **Vídeo montado por IA: em espera.** O Bruno prefere o carrossel feito por ele (diferencia, já que
+- **Vídeo montado pelo Claude (01/12):** primeiro teste com o The Ivy: voz em off do Bruno + imagens dele +
+  texto na tela, montado com ffmpeg. Arquivos chegam pelo Google Drive (pasta compartilhada) ou anexados aqui.
+- **Vídeo montado por IA (antes):** O Bruno prefere o carrossel feito por ele (diferencia, já que
   muita gente usa vídeo de IA). O Claude consegue montar vídeo com ffmpeg a partir de fotos/takes dele, se pedir.
 - **Resultado 1º post do plano (Aristóteles, 04/11):** 355 de alcance, 0 salvamentos, 0 seguidores.
   Série "5 ensinamentos" pausada em carrossel; testar filosofia/história em Reel falado com analogia.
