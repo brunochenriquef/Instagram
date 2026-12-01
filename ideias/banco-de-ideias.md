@@ -160,7 +160,7 @@ sem perder a curadoria e o "bom gosto" que fizeram as pessoas chegarem? (Liga co
 | Status | Filósofo | Ideias |
 |---|---|---|
 | 🎬 | **Aristóteles** | Pronto: `roteiros/carrossel-aristoteles.md` |
-| ⬜ | **Platão** | "O começo é a parte mais importante do trabalho" (República) · Alegoria da caverna (sair da bolha) · A carruagem do Fedro (razão conduzindo a emoção nas decisões) · Sócrates via Platão: "Uma vida sem exame não vale a pena ser vivida" (Apologia) |
+| 🎬 | **Platão** → virou Reel com IA (alegoria da caverna, uma ideia só): `roteiros/2026-12-01-platao-caverna-ia-playbook.md` (01/12) | "O começo é a parte mais importante do trabalho" (República) · Alegoria da caverna (sair da bolha) · A carruagem do Fedro (razão conduzindo a emoção nas decisões) · Sócrates via Platão: "Uma vida sem exame não vale a pena ser vivida" (Apologia) |
 | ⬜ | **Sêneca** | Tempo, medo, preparação, riqueza |
 | ⬜ | **Epicteto** | O que depende e o que não depende de você |
 | ⬜ | **Marco Aurélio** | Obstáculo como caminho, disciplina, liderança |
