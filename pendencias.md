@@ -6,6 +6,8 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 
 | Item | Para quê | Prazo |
 |---|---|---|
+| ⬜ 10–15 fotos de referência pro time + aprovar a ficha do personagem | Reel com IA de Platão (v2) | esta semana |
+| ⬜ Aprovar o roteiro enxuto (~1min25) e gravar a narração | Reel com IA de Platão (v2) | depois da ficha |
 | ✅ Faturamento da Move ("passou dos 6 dígitos em 6 meses") | Reel 0 → 6 dígitos | 09/11 |
 | ✅ Perguntas dos fundos (gravadas no vídeo dos VCs) | Reel dos 10 VCs | 13/11 |
 | ✅ Gravação dos 3 vídeos (0 → 6 dígitos, 10 VCs, Alexandre) | Lançamento na semana de 16/11 | 13/11 |

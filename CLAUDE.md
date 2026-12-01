@@ -68,6 +68,9 @@ Responda sempre em **português do Brasil**, direto ao ponto, tom de parceiro de
   texto na tela, montado com ffmpeg. Arquivos chegam pelo Google Drive (pasta compartilhada) ou anexados aqui.
 - **Reel com IA nº 2 (01/12):** Platão, alegoria da caverna (uma ideia só, gancho "Platão descreveu o seu feed há 2.400 anos").
   Playbook para o time: `roteiros/2026-12-01-platao-caverna-ia-playbook.md` (também em doc compartilhável). Sai depois do The Ivy.
+  **v2 (01/12):** roteiro do Bruno (~1min25 na versão enxuta; original ≈ 2 min), 18 cenas, **protagonista = personagem de IA
+  com o rosto do Bruno** (ficha aprovada por ele antes das cenas). Community entra como prova pessoal, não como venda;
+  o Bruno não gosta de CTA óbvio ("manda pra quem…"): prefere fechar com pergunta que deixa a pessoa pensando.
 - **Vídeo montado por IA (antes):** O Bruno prefere o carrossel feito por ele (diferencia, já que
   muita gente usa vídeo de IA). O Claude consegue montar vídeo com ffmpeg a partir de fotos/takes dele, se pedir.
 - **Resultado 1º post do plano (Aristóteles, 04/11):** 355 de alcance, 0 salvamentos, 0 seguidores.
