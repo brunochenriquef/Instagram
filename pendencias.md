@@ -15,7 +15,6 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 | ✅ Gravação dos 3 vídeos (0 → 6 dígitos, 10 VCs, Alexandre) | Lançamento na semana de 16/11 | 13/11 |
 | ✅ Fazedores Ep. 1: João Gabriel (SP) | Série de collab | qui 19/11 |
 | ⬜ Vídeo de um encontro da Community (trecho com frase forte) | Corte em collab com @communityne | próxima semana |
-| ⬜ Cupom ou código próprio na Move (ex.: FAZEDORES) | Medir reservas vindas do perfil | quando der |
 | ⬜ Conectar o LinkedIn no Metricool (opcional) | Medir o LinkedIn junto | quando der |
 | ⬜ Renomear destaques e trocar fixados (ver `estrategia/perfil-bio.md`) | Converter visita em seguidor | quando der |
 
