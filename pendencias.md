@@ -6,6 +6,8 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 
 | Item | Para quê | Prazo |
 |---|---|---|
+| ⬜ Confirmar a grade da semana e a palavra-chave dos Stories da Move (ex.: "MAR") | Base em `estrategia/posicionamento.md` | esta semana |
+| ⬜ Cupom FAZEDORES ou "como nos conheceu" na reserva da Move | Provar que o Instagram vende (objetivo nº 1) | urgente |
 | ⬜ 10–15 fotos de referência pro time + aprovar a ficha do personagem | Reel com IA de Platão (v2) | esta semana |
 | ⬜ Aprovar o roteiro enxuto (~1min25) e gravar a narração | Reel com IA de Platão (v2) | depois da ficha |
 | ✅ Faturamento da Move ("passou dos 6 dígitos em 6 meses") | Reel 0 → 6 dígitos | 09/11 |

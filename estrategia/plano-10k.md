@@ -39,6 +39,9 @@ Dados completos em `relatorios/2026-11-04-diagnostico-inicial.md`.
 
 ## Posicionamento (fio condutor)
 
+> **Atualizado em 02/12:** a base agora está em `estrategia/posicionamento.md` (objetivos em ordem, persona,
+> públicos, formatos e grade da semana). O texto abaixo é a versão de 03/11.
+
 > **"Construindo negócios e uma vida com boas escolhas."**
 
 Tudo que você posta responde a uma de três perguntas:

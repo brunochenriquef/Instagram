@@ -103,19 +103,25 @@ Responda sempre em **português do Brasil**, direto ao ponto, tom de parceiro de
   de temas em alta (chega no app do ChatGPT, não por e-mail). Quando ele colar aqui, filtrar pelos pilares; um tema bom substitui o post do dia.
 - Detalhes: `relatorios/2026-11-04-diagnostico-inicial.md`.
 
-## Persona (rascunho — ainda em construção)
+## Posicionamento e objetivos (definidos com o Bruno em 02/12)
 
-O Bruno ainda não tem a persona definida. Hipótese de trabalho, a validar com dados:
+**Base completa: `estrategia/posicionamento.md`** (objetivos, persona, públicos, funil, biblioteca de formatos,
+Stories e grade da semana). Todo plano e pauta parte dela.
 
-> Jovem empreendedor que está construindo um marketplace do zero e uma comunidade,
-> e mostra o caminho com bom gosto e critério: menos barulho, escolhas melhores.
-
-- **Público-alvo:** homens e mulheres de 20 a 35 anos, empreendedores ou querendo
-  empreender, que valorizam estilo de vida, mar/lazer e decisões bem feitas.
-- **Tom de voz:** confiante sem arrogância, minimalista (frases curtas), autêntico,
-  sem "coach" e sem promessas milagrosas.
-
-Atualize esta seção quando a persona for validada.
+- **Em uma frase:** empreendedor de São Luís que começou a construir negócios no meio da Medicina; hoje constrói
+  a Move e a Community e mostra o caminho com critério (menos barulho, escolhas melhores).
+- **Objetivos em ordem:** (1) **vender e crescer a Move** (principal); (2) autoridade com empresários;
+  (3) Community (2º plano); (4) crescer o perfil (10k); (5) relacionamento e lifestyle.
+  Medicina em 3º plano: é a **origem** ("comecei a empreender no meio da Medicina"), não o futuro.
+- **Três públicos:** cliente da Move (São Luís: os 62% locais são o público certo para vender), jovem fazedor
+  (Brasil, alcance), empresário (autoridade, parcerias).
+- **Regra do funil:** Reel traz gente nova; Stories vendem. Move sem cara de anúncio no feed; divulgação direta
+  nos Stories (qua–sex, antes do fim de semana). Community entra como prova, convite só nos Stories.
+- **Stories:** o Bruno tem um agendamento na outra IA que, 2x/semana, entrega uma **sequência de Stories com
+  história** (contexto → desenvolvimento → CTA de enquete ou palavra-chave). Alternar: engajamento (ter) e
+  palavra-chave da Move/Community (qui).
+- **Persona:** construindo em público, com repertório (cinema, filosofia, cases), bom gosto e fé como pano de
+  fundo. Não é coach, não é médico de conteúdo de saúde, não é perfil de anúncio.
 
 ## Pilares de conteúdo
 
