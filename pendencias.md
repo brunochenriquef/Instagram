@@ -6,6 +6,7 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 
 | Item | Para quê | Prazo |
 |---|---|---|
+| ⬜ O Reel do Platão de 01/12 já era o vídeo do playbook ou um teste? (define se o vídeo com IA muda de ângulo) | Reel com IA de Platão (v2) | antes de o time gerar as cenas |
 | ⬜ Confirmar a grade da semana e a palavra-chave dos Stories da Move (ex.: "MAR") | Base em `estrategia/posicionamento.md` | esta semana |
 | ⬜ Cupom FAZEDORES ou "como nos conheceu" na reserva da Move | Provar que o Instagram vende (objetivo nº 1) | urgente |
 | ⬜ 10–15 fotos de referência pro time + aprovar a ficha do personagem | Reel com IA de Platão (v2) | esta semana |
@@ -24,10 +25,10 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 | ✅ 10 VCs publicado | 24/11 | — |
 | ⬜ Edição do Alexandre (atrasada) | Assim que chegar | — |
 | ✅ 10 VCs publicado (23/11) e dump de SP (24/11) | — | — |
-| ⬜ Matarazzo: gravar no celular (em São Luís) + separar fotos/vídeos seus da Matarazzo feitos em SP | Sáb 28 | sex 27 |
+| ⬜ Matarazzo: gravar no celular (em São Luís) + separar fotos/vídeos seus da Matarazzo feitos em SP | Sex 04/12 | qui 03 |
 | ⬜ João Gabriel / Mateus Couto: gravaram algo? | Fazedores Ep. 1 e 2 | quando puder |
-| ⬜ **Gravar O Poderoso Chefão no celular** (pendente desde 17/11) | Reel de seg 30/11 | **hoje** |
-| ⬜ Escolher quem homenagear no carrossel de qui 03/12 | Reconhecimento pelo nome | qua 02 |
+| ⬜ **Gravar O Poderoso Chefão no celular** (pendente desde 17/11) | Reserva de sex 04 (se o Matarazzo não estiver pronto) | qui 03 |
+| ⬜ Escolher quem homenagear no carrossel de qui 03/12 | Reconhecimento pelo nome | **hoje (qui 03)** |
 | ✅ Quem encontrar em SP: João Gabriel | Collab de qui 19 | 16/11 |
 | ⬜ @ do João + ok dele para citar o Theo e a PIB | Collab de qui 19 | antes de gravar |
 | ⬜ Agendar o carrossel de São Luís antes de viajar | Sex 20 | antes da viagem |
