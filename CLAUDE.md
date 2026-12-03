@@ -7,7 +7,7 @@ Responda sempre em **português do Brasil**, direto ao ponto, tom de parceiro de
 ## Quem é o Bruno (contexto)
 
 - **@:** @brunochenriquef — conta profissional, com página do Facebook vinculada
-- **Seguidores:** 1.667 (em 03/11/2026)
+- **Seguidores:** 1.667 (em 03/11/2026) · 1.720 (em 01/12/2026)
 - **Meta:** 10.000 seguidores em **6 meses, até 03/05/2027** (faltam ~8.300; ~46/dia).
   Marcos mensais em `estrategia/plano-10k.md`.
 - **Dados:** Metricool conectado (marca "Brunochenriquef", brandId `7858697`,
@@ -101,6 +101,12 @@ Responda sempre em **português do Brasil**, direto ao ponto, tom de parceiro de
 - **Decisão de 24/11:** finalizar os vídeos da biblioteca de stand-by antes de trazer ideias novas.
 - **Temas do momento:** o Bruno recebe a cada 2 dias, de um agendamento no ChatGPT, uma lista
   de temas em alta (chega no app do ChatGPT, não por e-mail). Quando ele colar aqui, filtrar pelos pilares; um tema bom substitui o post do dia.
+- **Revisão do mês 1 (03/12):** 1.720 seguidores em 01/12 (+53 no mês) vs. marco de 2.370. Os 10k em maio não são
+  viáveis no ritmo atual; proposta de recalibrar para 3.000 + reservas da Move (decisão pendente com o Bruno).
+  **Dobrar:** história + reconhecimento pelo nome, Move com tese (acesso > posse), Reel com experiência real/número e
+  tema em alta. **Reduzir:** Reel de frase sem história, estático de frase (quinzenal), dump como ferramenta de
+  crescimento. No Threads, texto próprio vai bem; repost da legenda do Reel não (6–9 views).
+  O Poderoso Chefão (8,6k no Threads) segue sem virar Reel. Relatório: `relatorios/2026-12-mensal.md`.
 - Detalhes: `relatorios/2026-11-04-diagnostico-inicial.md`.
 
 ## Posicionamento e objetivos (definidos com o Bruno em 02/12)

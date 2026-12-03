@@ -6,6 +6,7 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 
 | Item | Para quê | Prazo |
 |---|---|---|
+| ⬜ **Decidir a meta:** manter 10k em 03/05 (com orçamento de impulso) ou recalibrar para 3.000 + reservas da Move | Revisão mensal 03/12 (`estrategia/plano-10k.md`) | até seg 07/12 |
 | ⬜ O Reel do Platão de 01/12 já era o vídeo do playbook ou um teste? (define se o vídeo com IA muda de ângulo) | Reel com IA de Platão (v2) | antes de o time gerar as cenas |
 | ⬜ Confirmar a grade da semana e a palavra-chave dos Stories da Move (ex.: "MAR") | Base em `estrategia/posicionamento.md` | esta semana |
 | ⬜ Cupom FAZEDORES ou "como nos conheceu" na reserva da Move | Provar que o Instagram vende (objetivo nº 1) | urgente |

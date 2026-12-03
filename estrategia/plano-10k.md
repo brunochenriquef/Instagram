@@ -9,6 +9,23 @@
 > pessoal (decisão do Bruno; tráfego pago fica só na Move), o crescimento depende de
 > ganchos melhores, mais volume de Reels e collabs toda semana.
 
+## ⚠️ Revisão do mês 1 (03/12/2026)
+
+Relatório: `relatorios/2026-12-mensal.md`. **1.720 seguidores em 01/12** (+53 no mês) contra o marco de **2.370**
+(~8% do previsto). No ritmo atual (~2/dia), os 10k em 03/05 não são viáveis: faltam ~55/dia.
+
+**Cenários (decisão do Bruno):**
+
+| Cenário | Meta em 03/05/2027 | O que exige |
+|---|---|---|
+| **A · Manter** | 10.000 | ~1.650/mês. Orçamento fixo de impulsionamento, collab semanal com perfis bem maiores e 5 Reels/semana. Ainda depende de vários Reels estourarem |
+| **B · Realista (recomendado)** | **3.000** + reservas da Move vindas do Instagram como métrica principal | Ritmo crescendo todo mês (abaixo). Alinhado à base nova: vender a Move é o objetivo nº 1 |
+
+Marcos do cenário B: 03/01 **1.870** (+150) · 03/02 **2.070** (+200) · 03/03 **2.320** (+250) · 03/04 **2.620** (+300) ·
+03/05 **3.000** (+380). Os 10k viram meta de longo prazo.
+
+Até o Bruno decidir, a tabela abaixo (original) continua valendo.
+
 ## Marcos mensais (crescimento acelera com o tempo)
 
 | Mês | Data | Ganho no mês | Meta acumulada |
