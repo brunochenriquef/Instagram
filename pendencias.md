@@ -6,7 +6,10 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 
 | Item | Para quê | Prazo |
 |---|---|---|
-| ⬜ **Decidir a meta:** manter 10k em 03/05 (com orçamento de impulso) ou recalibrar para 3.000 + reservas da Move | Revisão mensal 03/12 (`estrategia/plano-10k.md`) | até seg 07/12 |
+| ⬜ **Escolher quem homenagear no carrossel de reconhecimento** (membro da Community, sócio ou mentor) | Ter 08/12 | seg 07/12 |
+| ⬜ **Gravar Cenas Ep. 1 (Poderoso Chefão) e Ep. 2 (Whiplash 4.263 views no Threads em 06/12)** | Seg 07 e sex 11/12 | esta semana |
+| ⬜ **Captar o "Um dia comigo"** (internato → marina → Community/judô; sem paciente) | Qui 10/12 | qua 09/12 |
+| ⬜ **Decidir a meta:** manter 10k em 03/05 (com orçamento de impulso) ou recalibrar para 3.000 + reservas da Move | Revisão mensal 03/12 (`estrategia/plano-10k.md`) | **atrasado** (era seg 07/12) |
 | ⬜ O Reel do Platão de 01/12 já era o vídeo do playbook ou um teste? (define se o vídeo com IA muda de ângulo) | Reel com IA de Platão (v2) | antes de o time gerar as cenas |
 | ⬜ Confirmar a grade da semana e a palavra-chave dos Stories da Move (ex.: "MAR") | Base em `estrategia/posicionamento.md` | esta semana |
 | ⬜ Cupom FAZEDORES ou "como nos conheceu" na reserva da Move | Provar que o Instagram vende (objetivo nº 1) | urgente |
@@ -26,7 +29,7 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 | ✅ 10 VCs publicado | 24/11 | — |
 | ⬜ Edição do Alexandre (atrasada) | Assim que chegar | — |
 | ✅ 10 VCs publicado (23/11) e dump de SP (24/11) | — | — |
-| ⬜ Matarazzo: gravar no celular (em São Luís) + separar fotos/vídeos seus da Matarazzo feitos em SP | Sex 04/12 | qui 03 |
+| ⬜ Matarazzo: gravar no celular (em São Luís) + separar fotos/vídeos seus da Matarazzo feitos em SP | remarcar (não saiu em 04/12) | — |
 | ⬜ João Gabriel / Mateus Couto: gravaram algo? | Fazedores Ep. 1 e 2 | quando puder |
 | ⬜ **Gravar O Poderoso Chefão no celular** (pendente desde 17/11) | Reserva de sex 04 (se o Matarazzo não estiver pronto) | qui 03 |
 | ⬜ Escolher quem homenagear no carrossel de qui 03/12 | Reconhecimento pelo nome | **hoje (qui 03)** |

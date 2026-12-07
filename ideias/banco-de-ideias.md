@@ -44,12 +44,21 @@ Regra: a capa e o meio entregam experiência ou informação útil; a Move apare
 | ⬜ | "Troquei [programa caro de sempre] por um dia no mar" | Boas escolhas + lifestyle, comparação honesta |
 | ⬜ | "Como um passeio da Move acontece, do pedido ao pôr do sol" | Bastidor em fotos: confiança e segurança |
 
+### Inspirado nas referências (rotina de 07/12)
+
+| Status | Formato | Gancho | Padrão de origem |
+|---|---|---|---|
+| 🎬 | Reel | **"Um dia comigo"**: "Interno de Medicina de manhã. Dono de uma empresa de barcos à tarde." → **qui 10/12** (sem paciente nem ambiente identificável) | @alfredosoares "Bora passar um dia comigo!!!" (26.187, ~14× a mediana) |
+| 🎬 | Reel papo | **"O barco sempre existiu. O que faltava era acesso."** → **sáb 12/12** | Alfredo sobre Oakberry ("o açaí sempre existiu") e JHSF ("vendem acesso e estilo de vida") |
+| ⬜ | Reel ou carrossel | História real de alguém comum + "muita gente leu como superação; eu leio como aula de negócio" (achar história local ou de membro da Community) | Alfredo, Cliver Huamán (23.764) |
+| ⬜ | Reel de fala | "Seu cliente paga pelo valor que você entrega ou pelo preço que você aceita cobrar?" (com caso real de precificação da Move) | Alfredo (19.247) |
+
 ### Inspirado nas referências (rotina de 30/11)
 
 | Status | Formato | Gancho | Padrão de origem |
 |---|---|---|---|
 | ⬜ | Reel ou carrossel | "Alugar uma lancha parece coisa de rico. Até você dividir a conta." (precisa do valor real por pessoa) | Case "o mercado ri do produto até ver o número" (@alfredosoares, Cellairis, 28,8k) |
-| 🎬 | Carrossel | Reconhecimento pelo nome de alguém da Community → qui 03/12 | Seu carrossel "a mesa" (+17 seguidores) + Alfredo/Tallis |
+| 🎬 | Carrossel | Reconhecimento pelo nome de alguém da Community → remarcado: **ter 08/12** (não saiu em 03/12) | Seu carrossel "a mesa" (+17 seguidores) + Alfredo/Tallis |
 | ⬜ | Reel | "Você não pode querer mudar alguém mais do que ela mesma deseja mudar." (adaptar com história da Move/Community) | @guilhermebenchimol (30k) |
 
 ### Inspirado nas referências (rotina de 16/11)
@@ -170,8 +179,8 @@ sem perder a curadoria e o "bom gosto" que fizeram as pessoas chegarem? (Liga co
 
 | Status | Cena | Origem |
 |---|---|---|
-| 🎬 | **Ep. 1 — O Poderoso Chefão**: Don Corleone não precisa levantar a voz | Threads 15/11 (**8.612 views**, recorde) → Ter 24/11 |
-| 🎬 | **Ep. 2 — Whiplash**: disciplina × obsessão | Threads 22/11 (1.265 views) → semana de 07/12 |
+| 🎬 | **Ep. 1 — O Poderoso Chefão**: Don Corleone não precisa levantar a voz | Threads 15/11 (**8.612 views**, recorde) → remarcado: **Seg 07/12** (parado desde 24/11) |
+| 🎬 | **Ep. 2 — Whiplash**: disciplina × obsessão | Threads 22/11 (1.499 views) e **06/12 (4.263 views)** → **Sex 11/12** |
 | ⬜ | **Ep. 3 — Sociedade dos Poetas Mortos (cena final)**: subir na carteira sem saber se alguém vai junto | Threads 29/11 (283 views) |
 | 🎬 | Sociedade dos Poetas Mortos: Keating sobe na mesa | Threads 08/11 (367 views) → Sex 13/11 |
 | 🎬 | O Show de Truman: a porta | Threads 26/10 (865 views) → Ter 10/11 |
