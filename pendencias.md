@@ -6,9 +6,11 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 
 | Item | Para quê | Prazo |
 |---|---|---|
-| ⬜ **Escolher quem homenagear no carrossel de reconhecimento** (membro da Community, sócio ou mentor) | Ter 08/12 | seg 07/12 |
-| ⬜ **Gravar Cenas Ep. 1 (Poderoso Chefão) e Ep. 2 (Whiplash 4.263 views no Threads em 06/12)** | Seg 07 e sex 11/12 | esta semana |
-| ⬜ **Captar o "Um dia comigo"** (internato → marina → Community/judô; sem paciente) | Qui 10/12 | qua 09/12 |
+| ⬜ **Escolher quem homenagear no carrossel de reconhecimento** (membro da Community, sócio ou mentor) | Dom 13/12 (não saiu na ter 08) | sáb 12/12 |
+| ⬜ **Gravar Whiplash (agora Ep. 1: 10.874 views no Threads, recorde da conta)** | Reel de sex 11/12 | **hoje (qui 10)** |
+| ⬜ Gravar Poderoso Chefão (passa a ser o Ep. 2) | Semana de 14/12 | próxima semana |
+| ⬜ **Captar o "Um dia comigo"** (internato → marina → Community/judô; sem paciente) | Semana de 14/12 | próxima semana |
+| ⬜ Fotos e informações do carrossel da Move de fim de ano (time da Move) | Semana de 14/12 (até ~18/12) | seg 14/12 |
 | ⬜ **Decidir a meta:** manter 10k em 03/05 (com orçamento de impulso) ou recalibrar para 3.000 + reservas da Move | Revisão mensal 03/12 (`estrategia/plano-10k.md`) | **atrasado** (era seg 07/12) |
 | ⬜ O Reel do Platão de 01/12 já era o vídeo do playbook ou um teste? (define se o vídeo com IA muda de ângulo) | Reel com IA de Platão (v2) | antes de o time gerar as cenas |
 | ⬜ Confirmar a grade da semana e a palavra-chave dos Stories da Move (ex.: "MAR") | Base em `estrategia/posicionamento.md` | esta semana |

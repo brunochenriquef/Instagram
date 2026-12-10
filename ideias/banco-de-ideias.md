@@ -179,8 +179,8 @@ sem perder a curadoria e o "bom gosto" que fizeram as pessoas chegarem? (Liga co
 
 | Status | Cena | Origem |
 |---|---|---|
-| 🎬 | **Ep. 1 — O Poderoso Chefão**: Don Corleone não precisa levantar a voz | Threads 15/11 (**8.612 views**, recorde) → remarcado: **Seg 07/12** (parado desde 24/11) |
-| 🎬 | **Ep. 2 — Whiplash**: disciplina × obsessão | Threads 22/11 (1.499 views) e **06/12 (4.263 views)** → **Sex 11/12** |
+| 🎬 | **O Poderoso Chefão** (passa a ser o **Ep. 2**): Don Corleone não precisa levantar a voz | Threads 15/11 (**8.612 views**) → não saiu em 07/12; remarcado para a semana de 14/12 |
+| 🎬 | **Whiplash** (vira o **Ep. 1**): disciplina × obsessão | Threads 22/11 (1.499 views) e **06/12 (10.874 views, novo recorde)** → **Sex 11/12** |
 | ⬜ | **Ep. 3 — Sociedade dos Poetas Mortos (cena final)**: subir na carteira sem saber se alguém vai junto | Threads 29/11 (283 views) |
 | 🎬 | Sociedade dos Poetas Mortos: Keating sobe na mesa | Threads 08/11 (367 views) → Sex 13/11 |
 | 🎬 | O Show de Truman: a porta | Threads 26/10 (865 views) → Ter 10/11 |
