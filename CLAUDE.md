@@ -109,6 +109,15 @@ Responda sempre em **português do Brasil**, direto ao ponto, tom de parceiro de
   O Poderoso Chefão (8,6k no Threads) segue sem virar Reel. Relatório: `relatorios/2026-12-mensal.md`.
 - Detalhes: `relatorios/2026-11-04-diagnostico-inicial.md`.
 
+## Tecnologia da community (desde 14/12/2026)
+
+- O **Carlos saiu** e o Bruno assumiu a parte tecnológica da community. O app dos membros saiu do ar em 08/12;
+  o Carlos entregou o código completo (160 arquivos: app Next.js, site público, backend da candidatura, Supabase + Resend + Vercel).
+- Projeto de religar: `projetos/community-app.md`. O código vai para um repositório **separado e privado** (`community-app`).
+- Decisões (14/12): e-mails assinam **"Equipe community"**; no site, "Quem conduz" tem **só o Bruno** por enquanto
+  (mais gente pode entrar depois). O Bruno ainda não tem contas no Supabase, na Vercel nem no Resend, nem domínio próprio.
+- Reflexo no conteúdo: a community não é mais "dos dois sócios". Ao falar dela, nunca citar o Carlos como sócio atual.
+
 ## Posicionamento e objetivos (definidos com o Bruno em 02/12)
 
 **Base completa: `estrategia/posicionamento.md`** (objetivos, persona, públicos, funil, biblioteca de formatos,

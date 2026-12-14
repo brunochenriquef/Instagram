@@ -6,6 +6,10 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 
 | Item | Para quê | Prazo |
 |---|---|---|
+| ⬜ **App da community (religar):** comprar o domínio no registro.br (ex.: `communityne.com.br`) | Sem domínio, o e-mail não chega aos membros | esta semana |
+| ⬜ App da community: criar contas no Supabase, na Vercel e no Resend (mesmo e-mail nas três) | Religar o app (`projetos/community-app.md`) | esta semana |
+| ⬜ App da community: criar o repositório privado `community-app` no GitHub e liberar o app do Claude nele | O Claude sobe o código já ajustado | hoje |
+| ⬜ App da community: conferir se `Listas da community.xlsx` está no pacote do Carlos | Trazer os membros de volta | antes do passo 11 |
 | ⬜ **Lista de quem construiu 2026 com você** (nomes + @) | Carrossel "Quem construiu 2026 comigo", dom 27/12 | qua 23/12 |
 | ⬜ **Gravar Whiplash (Ep. 1: 10.877 views no Threads)** | Reel de seg 14/12 (não saiu na sex 11) | seg 14/12 |
 | ⬜ Gravar Poderoso Chefão (Ep. 2) | Qui 17/12 | qua 16/12 |
