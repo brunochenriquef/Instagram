@@ -6,11 +6,13 @@ Atualizado pelo Claude a cada rotina. ✅ = resolvido.
 
 | Item | Para quê | Prazo |
 |---|---|---|
-| ⬜ **Escolher quem homenagear no carrossel de reconhecimento** (membro da Community, sócio ou mentor) | Dom 13/12 (não saiu na ter 08) | sáb 12/12 |
-| ⬜ **Gravar Whiplash (agora Ep. 1: 10.874 views no Threads, recorde da conta)** | Reel de sex 11/12 | **hoje (qui 10)** |
-| ⬜ Gravar Poderoso Chefão (passa a ser o Ep. 2) | Semana de 14/12 | próxima semana |
-| ⬜ **Captar o "Um dia comigo"** (internato → marina → Community/judô; sem paciente) | Semana de 14/12 | próxima semana |
-| ⬜ Fotos e informações do carrossel da Move de fim de ano (time da Move) | Semana de 14/12 (até ~18/12) | seg 14/12 |
+| ⬜ **Lista de quem construiu 2026 com você** (nomes + @) | Carrossel "Quem construiu 2026 comigo", dom 27/12 | qua 23/12 |
+| ⬜ **Gravar Whiplash (Ep. 1: 10.877 views no Threads)** | Reel de seg 14/12 (não saiu na sex 11) | seg 14/12 |
+| ⬜ Gravar Poderoso Chefão (Ep. 2) | Qui 17/12 | qua 16/12 |
+| ⬜ **Qual canal mais traz reserva na Move?** (indicação, foto de cliente, Stories…) | Papo de sáb 19/12 ("o básico sempre vende") | sex 18/12 |
+| ⬜ Gravar 2–3 Reels de reserva com o videomaker | Não zerar semana difícil | janeiro |
+| ⬜ Captar o "Um dia comigo" (internato → marina → Community/judô; sem paciente) | Janeiro | — |
+| ⬜ Fotos e informações do carrossel da Move de fim de ano (time da Move) | Qua 16/12 | seg 14/12 |
 | ⬜ **Decidir a meta:** manter 10k em 03/05 (com orçamento de impulso) ou recalibrar para 3.000 + reservas da Move | Revisão mensal 03/12 (`estrategia/plano-10k.md`) | **atrasado** (era seg 07/12) |
 | ⬜ O Reel do Platão de 01/12 já era o vídeo do playbook ou um teste? (define se o vídeo com IA muda de ângulo) | Reel com IA de Platão (v2) | antes de o time gerar as cenas |
 | ⬜ Confirmar a grade da semana e a palavra-chave dos Stories da Move (ex.: "MAR") | Base em `estrategia/posicionamento.md` | esta semana |
